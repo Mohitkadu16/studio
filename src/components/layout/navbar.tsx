@@ -136,8 +136,8 @@ export function Navbar() {
         style={{ width: `${scrollProgress}%` }}
       />
       <MaxWidthWrapper className="flex items-center justify-center p-4 h-16 space-x-4">
-        <Link href="/" className="flex items-center gap-2 text-xl font-bold space-x-1" onClick={handleLinkClick} aria-label="StudKits Home">
-          <Target className="h-7 w-7" aria-hidden="true" />
+        <Link href="/" className="flex items-center gap-1 text-xl font-bold space-x-1" onClick={handleLinkClick} aria-label="StudKits Home">
+          <img src="/images/white studkits logo.webp" alt="StudKits" className="h-11 w-14" aria-hidden="true" />
           <span>StudKits</span>
         </Link>
         {/* Mobile menu button */}
